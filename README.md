@@ -1,5 +1,5 @@
 # tvapk
-收集各大AndroidTV的apk应用，可免费看各种vip和国外电影电视。如大家有也可以贡献一下。把你们的应用apk提交上来，感谢了。<br>
+收集各大AndroidTV的apk应用，可免费看各种影视和国外电影电视。如大家有也可以贡献一下。把你们的应用apk提交上来，感谢了。<br>
 ***另有安卓和ios的影视剧软件，可前往[安卓影视剧合集](https://github.com/Archmage83/Android_apk)或[IOS影视剧合集](https://github.com/Archmage83/ios_ipa)下载，请给点个赞吧***<br>
 ***如有失效的apk请及时提issue告知***
 
@@ -14,7 +14,7 @@
 * 英语TV
 * 绘本故事TV   登录既是会员
 * 中学步课堂TV会员版
-* 老友TV生活学堂   需登陆才可解锁V1P
+* 老友TV生活学堂
 * 新TVBox   刚打开以后，点击首页，默认是没有数据源 进入设置，配置地址填写`https://freed.yuanhsing.cf/TVBox/meowcf.json`回到首页就是影视界面了！
 * 宝宝英语启蒙
 * LocalSend安卓通用适配TV  手机电视电脑文件互传工具 [官网下载链接](https://localsend.org/#/)
